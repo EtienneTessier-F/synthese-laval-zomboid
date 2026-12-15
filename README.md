@@ -75,59 +75,62 @@ Le concept combine la tension tactique des jeux de survie à un décor concret e
 
 ### Préproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Rédiger le document de concept, définir le périmètre de la démo de campagne et préparer le dossier de financement
+- Tâche : Créer le moodboard, la palette, les maquettes d'interface (hud, inventaire, menu) et le diagramme des phases
+- Tâche : Assembler un prototype jouable minimal (déplacement, fouille, map sonore et boucle simple)
+- Intervenants : Concepteur de jeu / chef de projet, artiste / designer UI, programeur prototipe
+- Livrable de fin de phase : Dossier de présentation de campagne, maquettes d'interface et prototype jouable de base
 
 ### Production
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Développer le premier secteur / quartier jouable de laval avec zones de fouile, obstacles et POI
+- Tâche : Intégrer la mécanique coeur, la gestion d'inventaire/artisanat léger et les états de transition entre phases
+- Tâche : produire et intégrer les sprites, tuiles d'environnement, animations et effets sonores / musique dynamique
+- Intervenants : Programmeurs, artistes 2d / level designers, conceptueurs sonores
+- Livrable de fin de phase : Démo jouable stable illustrant la boucle complète et l'ambiance du jeu
 
 ### Postproduction
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable de fin de phase : ...
+- Tâche : Réaliser les tests utilisateur pour équilibrer la difficulté du jeu et l'interface
+- Tâche : Corriger les bugs graves, Optimiser la perfomance et poffiner le complet du visuel - sonore
+- Tâche : Monter la bande-annonce de campagne, les captures d'écran et la page de financement
+- Intervenants : Équipe de dev, Testeurs / QA, Gérant média
+- Livrable de fin de phase : Version démo prêt pour les contributeurs et kit média complet de campagne
 
 ### Opération
 
-- Tâche : ...
-- Tâche : ...
-- Tâche : ...
-- Intervenants : ...
-- Livrable (ou mesure de succès) : ...
+- Tâche : Lancer la campagne de financement, publier les mises a jour régulièrement et répondre au questions de la communeautée
+- Tâche : Distribuer les récompenses numériques et recueillir les retours des contribueurs pour orienter la suite du développement
+- Tâche : Suivre l'avancement des nouvelles versions
+- Intervenants : Producteur / community manager, équipe de développement
+- Livrable (ou mesure de succès) : Atteinte de l'objectif de financement, taux d'engagement dews contributeurs et livraison des contreparties prévues
 
 ### Les risques
 
-- Risque 1 : ... (solution : ...)
-- Risque 2 : ... (solution : ...)
+- Risque 1 : Périmètre trop ambitieux pour une petite équipe (solution : limiter la démo et la cmpagne a un secteur clé de laval bien concu et extensible par mises a jour)
+- Risque 2 : manque d'intéret / visibilité (solution : publier tot un prototype / extrait jouable, miser sur l'identitée québécoise et partager des visuels concrets de l'avancement du projet)
 
 ## 6. Le plan de financement
 
 | Palier | Récompense |
 |---|---|
-| 1 | ... |
-| 2 | ... |
-| 3 | ... |
+| 1 | Remerciements aux crédits + accès anticipé / version numérique du jeu a sa sortie |
+| 2 | Récompenses précédentes + accès a la démo + beta contributeurs + package média (fond d'écran et bande son) |
+| 3 | Récompenses précédentes + Nom d'un personnage dans le lore, d'une rue on d'un petit endroit, accès au channel privé des contributeurs, Version physique du jeu une semaine avant tous les autres |
 
-- Promotion de la campagne (1 stratégie) : ... (pourquoi elle rejoint le public cible : ...)
+- Promotion de la campagne (1 stratégie) : Publier de courts extraits vidéo et comparatifs visuels/ludiques (montrant la boucle de fouille sous tension et les reperes de laval) sur les réseaux sociaux et communeautés de jeux indépendants / survie.  (pourquoi elle rejoint le public cible : Les joueurs de 18 a 30 ans découvrent et partagent facilement des clips courts et concrets qui montrent immédiatement le gameplay et l'originalité du décor avant de s'engager.)
 
 ## 7. La conclusion
 
-- Ce qui rend le projet innovant : ...
-- Ce qui le distingue de la concurrence : ...
-- Pourquoi il pourrait attirer des contributeurs : ...
+- Ce qui rend le projet innovant : La liaison d'une simulation de survie axée sur la prise de risque et la discrétion avec un ancrage géographico-culturel précis a laval, pensée des le départ pour validé l'intéret du public
+- Ce qui le distingue de la concurrence : Contrairement au jeux de survie situer dans des villes américaines fictives ou génériques, le projet exploite une géographie et une culture familière au public d'ici, tout en offrant une rare représentation du territoire québécois.
+- Pourquoi il pourrait attirer des contributeurs : Il offre une proposition facile a comprendre en quelques secondes, un potentiel d'humour et d'immersion locale fort, ainsi que des contreparties concrètes (bveta, crédits, éléments dans le monde) qui impliquent directement la communeautée.
 
 ## 8. Sources et crédits
 
 - « Titre de l'image », par ..., [Source](lien), [Licence](lien)
 - « Titre du son », par ..., [Source](lien), [Licence](lien)
-- Contenu généré par IA : outil et version, requête utilisée : ...
+- Contenu généré par IA : outil et version, requête utilisée : 
+- Image 1: Gemini 4's nano banana 3 : Moodboard de direction artistique (« Laval Zomboid — Survivre à Laval ») : un tableau de présentation regroupant des vignettes isométriques en style semi-réaliste/pixel art illustrant une apocalypse zombie à Laval (rues inondées ou désertées, panneaux d'autoroute et repères routiers comme l'Autoroute 15 et le Pont Viau, zones commerciales/dépanneurs, autobus urbains et berges de rivière avec des zombies), accompagnées d'une carte de palette de couleurs désaturées (gris asphalte/béton `#2B303A`, `#4A525D`, `#8D99AE` et accents d'alerte/signalisation `#D9534F`, `#E09F3E`), de planches de personnages et d'objets (bâton de hockey, pied-de-biche, fournitures) et du titre central « LAVAL ZOMBOID — SURVIVRE À LAVAL ».
+- Image 2: Gemini 4's nano banana 3 : Croquis de l'interface (HUD et écran principal) : une maquette dessinée à main levée sur papier quadrillé représentant une scène urbaine isométrique avec un survivant, des zombies, des bâtiments résidentiels et un dépanneur, entourée d'éléments d'interface annotés : jauges de santé, d'endurance et de faim/soif en haut à gauche, indicateur d'état, horodatage (« LAVAL - JOUR 12 - 06:45 ») et indicateur de niveau de bruit en haut au centre, mini-carte locale de Laval indiquant un point d'évacuation (« PONT VIAU / ÉVACUATION ») en haut à droite, grille d'inventaire/sac à dos avec poids (`12 / 20 kg`) en bas à droite, barre d'accès rapide (`1-6`) en bas au centre et rappels de contrôles clavier (discrétion, fouille, course) en bas à gauche.
+- Image 3: Gemini 4's nano banana 3 : Diagramme des phases de jeu et mécaniques : un organigramme structuré sur fond sombre intitulé « DIAGRAMME DES PHASES DE JEU & MÉCANIQUES - LAVAL ZOMBOID », partant d'un point de départ (« Arrivée à Laval ») vers trois phases principales — Phase 1 : Exploration & Fouille (déplacements discrets, fouille, éviter le bruit), Phase 2 : Confrontation & Repli (combat rapproché, fuite tactique, barricades, gestion des blessures) et Phase 3 : Gestion & Préparation (artisanat, soins, tri de l'inventaire, planification de la sortie de l'île) — avec les flèches de transition selon le bruit/repérage ou la mise à l'abri, et les aboutissements vers « VICTOIRE (ÉVACUATION RÉUSSIE) » (via les ponts de Laval avec ressources) ou « DÉFAITE (MORT / SURVIVANT INFECTÉ) ».
