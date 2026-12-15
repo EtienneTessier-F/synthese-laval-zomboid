@@ -22,7 +22,7 @@ Ce qui est important pour ce public : L'authenticité de l'ambiance, la tension 
 
 ## 2. Le concept
 
-- Catégorie et genre : Simulation - survie / gestion de ressources
+- Catégorie et genre : Simulation - survie / gestion de ressources - vue isométrique
 - Plateforme(s) : PC (windows, linux / steam) présentation de campagne sur itch.io / kickstarter
 - Le concept en une phrase (un personnage, un objectif, un obstacle) : Un survivant isolé a laval doit sécuriser des vivres et franchir les axes de sortie de l'ile malgré une infection zombie grandissante et la pénurie de ressources
 - Durée d'une partie et rejouabilité (pourquoi recommencer ?) : De 5 a 30 heures pour l'objectif principal, avec la possibilitée de continuer de survivre en quittant la campagne pour retourner a laval pour récupérer des vivres, ou de vivre de la nature en campagne. Rejouer car la mort est permanente, et il est donc obligatoire de recommencer suite a celle ci, ou pour réessayer de survivre d'une facon différente ou avec des changements a la difficultée
@@ -52,22 +52,24 @@ Le concept combine la tension tactique des jeux de survie à un décor concret e
 
 <img width="1344" height="756" alt="Gemini_Generated_Image_z2t2anz2t2anz2t2" src="https://github.com/user-attachments/assets/3d926cd2-4343-46eb-b816-cc093052b23b" />
 
-- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : ...
-- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : ...
-    - Quel est le lien avec le projet? ...
-- Typographies (au moins 2 graisses, pour le titre et l'interface) : ...
-    - Quel est le lien avec le projet? ...
-- Ambiance sonore et musique : ...
+- Style visuel (pixel art, 2D dessiné, 3D, etc.) et pourquoi il convient au jeu : Vue isométrique 2d / style semi-réaliste (inspiré du jeu Sims 2000). Ce style convient bien a une petite équipe car il permet une bonne lisibilité des obstacles, objets au sol et lignes de vue.
+- Palette (nommez l'ambiance, ex. : Sunset Miami vibe) : Ambiance "grise urbaine et brouillard de rivière" tons désaturé.s d'asphalte, béton et brume matinale. 
+    - Quel est le lien avec le projet? Elle traduit l'atmosphère de fin du monde, de solitude et de tensiuon d'une banlieu urbaine en crise
+- Typographies (au moins 2 graisses, pour le titre et l'interface) : une police industrièle bold et black pour les titres et panneaux d'alerte, et une police sans-empatement genre semiBold pour l'inventaire, les menu etc
+    - Quel est le lien avec le projet? le contraste entre l'utilitaire lisible et l'aspect plus brut des titres démontre l'aspect rudimentaire de tout ce que le personnage controlé fait. Le texte n'est que texte
+- Ambiance sonore et musique : Ambiance naturaliste discret (vent, pas du joueur, oiseau) avec une musique adaptative au gameplay (beaucoup de zombie - musique qui s'intensifie)
 
 ## 4. La maquette
 
 - Croquis de l'interface (écran principal, HUD, menu) :
 
-Insérez l'image ici
+<img width="1152" height="864" alt="Gemini_Generated_Image_z2t2anz2t2anz2t2 (1)" src="https://github.com/user-attachments/assets/14bc44d5-db39-46db-88c3-b90d1628204c" />
+
 
 - Diagramme des mécaniques ou phases de jeu (phases, conditions de transition, victoire et défaite) :
 
-Insérez l'image ici
+<img width="1152" height="864" alt="Gemini_Generated_Image_z2t2anz2t2anz2t2 (2)" src="https://github.com/user-attachments/assets/d3686f4c-e383-40bf-b804-06e5606bbc3d" />
+
 
 ## 5. Le plan de développement
 
